@@ -2,3 +2,4 @@
 ## Basic Setup
 
 |Command |Use Case |
+|---|---|
