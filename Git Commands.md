@@ -3,3 +3,4 @@
 
 |Command |Use Case |
 |---|---|
+|git config --global user.name "Your Name" |Set your Git username |
