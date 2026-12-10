@@ -8,3 +8,4 @@
 |git config --list |Verify your Git configuration |
 |git init |Initialize a new Git repository |
 |git clone < repo-url > |Copy (clone) an existing repo from GitHub |
+---
