@@ -5,4 +5,5 @@
 |---|---|
 |git config --global user.name "Your Name" |Set your Git username |
 |git config --global user.email "your@email.com" |Set your Git email |
-~git config --list |Verify your Git configuration |
+|git config --list |Verify your Git configuration |
+|git init |Initialize a new Git repository |
