@@ -4,3 +4,4 @@
 |Command |Use Case |
 |---|---|
 |git config --global user.name "Your Name" |Set your Git username |
+|git config --global user.email "your@email.com" |Set your Git email |
